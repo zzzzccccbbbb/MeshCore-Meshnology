@@ -1,0 +1,9 @@
+# W15 dual-app: MeshCore (ota_0) + factory test (ota_1), 8MB flash
+# Keep in sync with ~/esp32/w15/w15/partitions.csv
+# Name,     Type, SubType, Offset,   Size,     Flags
+nvs,        data, nvs,     0x9000,   0x5000,
+otadata,    data, ota,     0xe000,   0x2000,
+meshcore,   app,  ota_0,   0x10000,  0x300000,
+factory,    app,  ota_1,   0x310000, 0x300000,
+spiffs,     data, spiffs,  0x610000, 0x1E0000,
+coredump,   data, coredump,0x7F0000, 0x10000,

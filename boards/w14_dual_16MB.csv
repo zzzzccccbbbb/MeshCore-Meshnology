@@ -1,0 +1,9 @@
+# W14 dual-app: MeshCore (ota_0) + factory test (ota_1), 16MB flash
+# Keep in sync with ~/esp32/w14/w14/partitions.csv
+# Name,     Type, SubType, Offset,   Size,     Flags
+nvs,        data, nvs,     0x9000,   0x5000,
+otadata,    data, ota,     0xe000,   0x2000,
+meshcore,   app,  ota_0,   0x10000,  0x640000,
+factory,    app,  ota_1,   0x650000, 0x640000,
+spiffs,     data, spiffs,  0xc90000, 0x360000,
+coredump,   data, coredump,0xFF0000, 0x10000,
